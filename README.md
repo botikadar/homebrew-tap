@@ -7,15 +7,12 @@ Homebrew packages for my macOS tools.
 A tiny macOS widget that keeps your Claude plan usage in view: session and weekly limits, reset times and renewal date, on a floating card. See [claude-usage-widget](https://github.com/botikadar/claude-usage-widget) for details.
 
 ```sh
-brew install --cask botikadar/tap/claude-usage
-```
-
-Or tap once, then install by name:
-
-```sh
 brew tap botikadar/tap
+brew trust --cask botikadar/tap/claude-usage
 brew install --cask claude-usage
 ```
+
+Recent versions of Homebrew only load casks from third-party taps you have trusted, hence the `brew trust` step. It trusts only this cask; use `brew trust botikadar/tap` to trust everything in the tap.
 
 The app is not notarized by Apple, so macOS blocks its first launch. Open **System Settings → Privacy & Security** and click **Open Anyway**, or run:
 
